@@ -185,6 +185,9 @@ overrides:
   'vega-voronoi': '5.1.0'
   'vega-wordcloud': '5.1.0'
   'vega-util': '2.1.0'
+  # Keep transitive undici 6.x consumers on the security-patched release without
+  # downgrading the application's direct undici 7.x dependency.
+  'undici@6.29.0': '6.29.1'
   'vscode-languageserver-types': '3.17.5'
 minimumReleaseAgeExclude:
   # First-party packages are trusted publishes; don't delay consuming fresh @elastic releases.
